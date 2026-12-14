@@ -62,3 +62,14 @@ A personal software project focused on Windows driver management.
 ### 💡 "Always learning. Always building. Always improving."
 
 📍 Italy 🇮🇹
+---
+
+<div align="center">
+
+### ⚔️ Personal Motto
+
+*Ibis, redibis, non morieris in bello.*
+
+**The same words. A different meaning.**
+
+</div>
