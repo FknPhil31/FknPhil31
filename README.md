@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="./banner.png" width="100%" alt="FknPhil31 - Computer Engineering & Software Development">
+</div>
+
+<br>
 # 👋 Hey, I'm Filippo!
 
 ### 🎓 Computer Engineering Student | 💻 Aspiring Software Developer
