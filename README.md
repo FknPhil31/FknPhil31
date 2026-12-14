@@ -3,8 +3,6 @@
 </div>
 
 <br>
-
-<br>
 # 👋 Hey, I'm Filippo!
 
 ### 🎓 Computer Engineering Student | 💻 Aspiring Software Developer
