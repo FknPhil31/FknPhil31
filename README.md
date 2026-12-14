@@ -1,16 +1,64 @@
-## Hi there 👋
+# 👋 Hey, I'm Filippo!
 
-<!--
-**FknPhil31/FknPhil31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Computer Engineering Student | 💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student from Italy, passionate about technology, software development and computer systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy experimenting with code, building personal projects and learning new technologies by turning ideas into real applications.
+
+---
+
+## ⚡ About Me
+
+- 🎓 Studying Computer Engineering.
+- 💻 Interested in software development and web technologies.
+- 🛠️ Building personal software projects.
+- 🌱 Constantly learning and improving my programming skills.
+- 🚀 Exploring new technologies and solving problems through code.
+
+---
+
+## 🧰 Technologies & Tools
+
+**Programming & Development**
+
+- C
+- Visual Basic
+- HTML
+- CSS
+- SQL (currently learning)
+- Batch scripting
+
+**Tools & Platforms**
+
+- Git & GitHub
+- Windows
+- Visual Studio Code
+
+---
+
+## 🚀 Featured Projects
+
+### 🖥️ Windows PC Optimizer
+A personal project focused on Windows 10 and 11 optimization and system maintenance.
+
+### 🌐 Palestra Zampetta
+A web development project created for gym management and online services.
+
+### ⚙️ Driver Manager
+A personal software project focused on Windows driver management.
+
+---
+
+## 🎯 Current Goals
+
+- Improve my programming and software engineering skills.
+- Develop more complex applications.
+- Expand my knowledge of databases and backend development.
+- Build a solid portfolio of practical projects.
+
+---
+
+### 💡 "Always learning. Always building. Always improving."
+
+📍 Italy 🇮🇹
