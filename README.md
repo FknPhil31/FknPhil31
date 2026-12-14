@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="./banner.png" width="100%" alt="FknPhil31 - Computer Engineering & Software Development">
+  <img src="./Banner.png" width="100%" alt="FknPhil31 Banner">
 </div>
+
+<br>
 
 <br>
 # 👋 Hey, I'm Filippo!
