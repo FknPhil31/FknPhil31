@@ -64,6 +64,24 @@ A personal software project focused on Windows driver management.
 
 ---
 
+### 🏋️ Palestra Zampetta 2.0
+
+A gym management website designed and developed by me.
+
+**Features:**
+- User registration and authentication
+- Online appointment booking
+- Trainer and course management
+- Subscription management
+- Administrative dashboard
+- MySQL database integration
+
+**Technologies:** PHP · MySQL · HTML · CSS · JavaScript
+
+**Live website:** https://palestrazampetta.altervista.org/
+
+**Status:** Online
+
 ### 💡 "Always learning. Always building. Always improving."
 
 📍 Italy 🇮🇹
